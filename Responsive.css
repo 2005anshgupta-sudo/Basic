@@ -1,0 +1,30 @@
+*{
+    margin:0;
+    padding: 0;
+    /*box-sizing:border-box;*/
+}
+body{
+    background-color: #444;
+    color: white;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows: 64px 1fr 64px;
+    height:100vh;
+    gap:1rem;
+}
+/*child tag css*/
+body>*{
+    padding:1rem;
+    border:2px solid #bbb;
+}
+header,footer{
+    grid-columns:1/-1;
+}
+/*for responsive cols*/
+@media(max-width:786px)
+{
+    body{
+        grid-template-columns: 1fr;
+        grid-template-rows: 100px 1fr 1fr 64px;
+    }
+}

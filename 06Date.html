@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+    </head>
+    <body>
+        <h3 style="color: red;" id="mydata1">
+        <h3 style="color:gray;" id="mydata2"></h3>
+        <button onclick="getData()">click</button>
+        <script>
+            var date = new Date();
+            function getData() {
+                //document.getElementById("mydata").innerText = date;
+                //document.getElementById("mydata").innerText = date.getDate();
+                 //document.getElementById("mydata").innerText = date.getFullYear();
+              // document.getElementById("mydata").innerText = date.getMonth();
+               //document.getElementById("mydata").innerText = date.getDate();
+               //document.getElementById("mydata").innerText = date.getHours();
+               //document.getElementById("mydata").innerText = date.getMinutes();
+               //document.getElementById("mydata").innerText = date.getSeconds();
+               document.getElementById("mydata1").innerText = date.getTime();
+               document.getElementById("mydata2").innerText = date.getDay();
+                        }
+        </script>
+        </h3>
+    </body>
+</html>
